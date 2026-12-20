@@ -19,4 +19,4 @@ Stdlib only (no PIL). `main.py` contains a tiny 2x-supersampling scanline
 rasterizer and writes a single 1024x1024 PNG to `/output/entry.png`
 (falling back to `./entry.png`).
 
-Bounty: https://make.fun/c/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df
+Bounty: https://make.fun/bounty/u-gemsen-one-image-santa-s-reindeer-caught-napping-on-b6bf37df
